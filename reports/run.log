@@ -4935,3 +4935,609 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
 2026-11-23 11:33:24,922 INFO run finished {'done': 0, 'skipped_existing': 0, 'errors': 200}
 2026-11-23 11:33:25,117 INFO alerts: no significant visibility changes (threshold 5.0 pts)
+2026-11-30 12:39:55,496 INFO questions: 100, markets: per question
+2026-11-30 12:39:55,614 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:39:55,615 ERROR google US D004: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:39:56,115 WARNING provider perplexity skipped: PERPLEXITY_API_KEY not set
+2026-11-30 12:39:56,116 WARNING provider openai skipped: OPENAI_API_KEY not set
+2026-11-30 12:39:56,177 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:39:56,178 ERROR gemini US D004: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:39:56,678 WARNING provider anthropic skipped: ANTHROPIC_API_KEY not set
+2026-11-30 12:39:56,788 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:39:56,790 ERROR google US D029: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:39:57,345 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:39:57,345 ERROR gemini US D029: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:39:57,943 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:39:57,943 ERROR google US D035: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:39:58,490 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:39:58,490 ERROR gemini US D035: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:39:59,171 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:39:59,172 ERROR google US D040: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:39:59,718 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:39:59,718 ERROR gemini US D040: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:00,316 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:00,317 ERROR google US D042: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:00,865 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:00,865 ERROR gemini US D042: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:01,467 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:01,467 ERROR google US D051: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:02,014 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:02,019 ERROR gemini US D051: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:02,621 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:02,621 ERROR google GB D052: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:03,176 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:03,181 ERROR gemini GB D052: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:03,779 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:03,779 ERROR google GB D059: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:04,374 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:04,376 ERROR gemini GB D059: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:04,965 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:04,966 ERROR google SG D062: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:05,509 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:05,510 ERROR gemini SG D062: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:06,150 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:06,151 ERROR google SG D063: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:06,700 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:06,701 ERROR gemini SG D063: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:07,291 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:07,291 ERROR google US D068: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:07,835 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:07,835 ERROR gemini US D068: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:08,434 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:08,435 ERROR google US D070: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:08,991 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:08,992 ERROR gemini US D070: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:09,591 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:09,591 ERROR google US D071: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:10,136 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:10,137 ERROR gemini US D071: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:10,804 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:10,805 ERROR google US D079: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:11,350 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:11,351 ERROR gemini US D079: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:11,941 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:11,941 ERROR google US D119: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:12,485 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:12,486 ERROR gemini US D119: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:13,088 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:13,089 ERROR google US D121: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:13,632 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:13,632 ERROR gemini US D121: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:14,232 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:14,232 ERROR google GB D136: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:14,782 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:14,783 ERROR gemini GB D136: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:15,377 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:15,377 ERROR google GB D139: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:15,921 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:15,922 ERROR gemini GB D139: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:16,525 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:16,525 ERROR google SG D141: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:17,075 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:17,076 ERROR gemini SG D141: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:17,672 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:17,672 ERROR google SG D142: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:18,215 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:18,216 ERROR gemini SG D142: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:18,805 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:18,805 ERROR google US D143: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:19,349 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:19,350 ERROR gemini US D143: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:19,953 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:19,953 ERROR google US D145: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:20,500 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:20,500 ERROR gemini US D145: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:21,100 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:21,101 ERROR google US D149: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:21,645 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:21,646 ERROR gemini US D149: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:22,253 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:22,253 ERROR google US D001: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:22,798 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:22,799 ERROR gemini US D001: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:23,389 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:23,390 ERROR google US D005: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:23,937 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:23,937 ERROR gemini US D005: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:24,533 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:24,533 ERROR google US D009: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:25,078 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:25,079 ERROR gemini US D009: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:25,675 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:25,675 ERROR google GB D013: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:26,220 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:26,220 ERROR gemini GB D013: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:26,813 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:26,813 ERROR google GB D017: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:27,370 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:27,370 ERROR gemini GB D017: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:27,960 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:27,961 ERROR google SG D021: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:28,504 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:28,505 ERROR gemini SG D021: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:29,099 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:29,100 ERROR google SG D025: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:29,648 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:29,648 ERROR gemini SG D025: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:30,240 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:30,241 ERROR google US D030: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:30,788 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:30,789 ERROR gemini US D030: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:31,383 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:31,384 ERROR google US D031: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:31,927 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:31,928 ERROR gemini US D031: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:32,533 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:32,533 ERROR google US D036: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:33,081 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:33,081 ERROR gemini US D036: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:33,681 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:33,681 ERROR google US D039: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:34,231 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:34,231 ERROR gemini US D039: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:34,824 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:34,824 ERROR google US D043: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:35,372 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:35,372 ERROR gemini US D043: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:35,964 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:35,965 ERROR google US D046: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:36,510 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:36,510 ERROR gemini US D046: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:37,108 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:37,109 ERROR google GB D050: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:37,653 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:37,653 ERROR gemini GB D050: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:38,247 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:38,248 ERROR google GB D054: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:38,802 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:38,802 ERROR gemini GB D054: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:39,401 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:39,401 ERROR google SG D058: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:39,947 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:39,947 ERROR gemini SG D058: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:40,542 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:40,543 ERROR google SG D061: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:41,087 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:41,087 ERROR gemini SG D061: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:41,681 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:41,682 ERROR google US D064: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:42,228 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:42,229 ERROR gemini US D064: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:42,823 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:42,824 ERROR google US D069: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:43,369 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:43,370 ERROR gemini US D069: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:43,965 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:43,965 ERROR google US D072: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:44,510 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:44,511 ERROR gemini US D072: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:45,103 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:45,103 ERROR google US D076: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:45,649 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:45,650 ERROR gemini US D076: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:46,248 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:46,248 ERROR google US D080: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:46,793 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:46,794 ERROR gemini US D080: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:47,379 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:47,379 ERROR google US D084: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:47,923 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:47,924 ERROR gemini US D084: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:48,529 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:48,530 ERROR google GB D088: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:49,071 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:49,072 ERROR gemini GB D088: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:49,662 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:49,662 ERROR google GB D092: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:50,208 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:50,209 ERROR gemini GB D092: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:50,825 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:50,825 ERROR google SG D096: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:51,376 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:51,377 ERROR gemini SG D096: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:51,986 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:51,986 ERROR google SG D100: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:52,532 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:52,533 ERROR gemini SG D100: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:53,129 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:53,129 ERROR google US D104: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:53,682 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:53,683 ERROR gemini US D104: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:54,274 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:54,275 ERROR google US D108: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:54,820 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:54,820 ERROR gemini US D108: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:55,499 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:55,500 ERROR google US D111: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:56,048 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:56,049 ERROR gemini US D111: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:56,645 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:56,645 ERROR google US D115: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:57,190 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:57,190 ERROR gemini US D115: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:57,784 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:57,785 ERROR google US D118: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:58,329 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:58,330 ERROR gemini US D118: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:40:58,925 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:40:58,926 ERROR google US D122: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:40:59,507 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:40:59,508 ERROR gemini US D122: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:00,112 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:00,113 ERROR google GB D125: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:00,657 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:00,658 ERROR gemini GB D125: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:01,268 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:01,268 ERROR google GB D129: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:01,812 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:01,812 ERROR gemini GB D129: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:02,408 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:02,409 ERROR google SG D133: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:02,952 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:02,953 ERROR gemini SG D133: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:03,540 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:03,541 ERROR google SG D137: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:04,085 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:04,088 ERROR gemini SG D137: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:04,680 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:04,681 ERROR google US D138: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:05,226 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:05,227 ERROR gemini US D138: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:05,818 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:05,819 ERROR google US D144: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:06,360 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:06,361 ERROR gemini US D144: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:06,951 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:06,951 ERROR google US D146: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:07,499 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:07,500 ERROR gemini US D146: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:08,085 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:08,085 ERROR google US D150: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:08,637 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:08,638 ERROR gemini US D150: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:09,240 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:09,240 ERROR google US D002: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:09,791 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:09,792 ERROR gemini US D002: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:10,424 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:10,425 ERROR google US D006: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:10,965 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:10,966 ERROR gemini US D006: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:11,554 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:11,554 ERROR google GB D010: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:12,098 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:12,098 ERROR gemini GB D010: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:12,689 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:12,689 ERROR google GB D014: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:13,235 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:13,236 ERROR gemini GB D014: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:13,832 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:13,833 ERROR google SG D018: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:14,382 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:14,382 ERROR gemini SG D018: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:14,986 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:14,986 ERROR google SG D022: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:15,530 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:15,531 ERROR gemini SG D022: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:16,133 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:16,134 ERROR google US D026: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:16,677 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:16,678 ERROR gemini US D026: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:17,272 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:17,272 ERROR google US D032: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:17,816 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:17,817 ERROR gemini US D032: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:18,402 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:18,403 ERROR google US D037: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:18,947 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:18,947 ERROR gemini US D037: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:19,543 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:19,543 ERROR google US D041: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:20,092 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:20,093 ERROR gemini US D041: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:20,688 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:20,688 ERROR google US D044: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:21,235 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:21,236 ERROR gemini US D044: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:21,834 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:21,835 ERROR google US D047: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:22,382 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:22,383 ERROR gemini US D047: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:22,971 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:22,971 ERROR google GB D053: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:23,523 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:23,524 ERROR gemini GB D053: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:24,112 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:24,113 ERROR google GB D055: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:24,660 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:24,661 ERROR gemini GB D055: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:25,248 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:25,249 ERROR google SG D060: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:25,800 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:25,800 ERROR gemini SG D060: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:26,392 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:26,393 ERROR google SG D065: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:26,939 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:26,939 ERROR gemini SG D065: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:27,534 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:27,534 ERROR google US D073: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:28,090 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:28,090 ERROR gemini US D073: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:28,695 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:28,696 ERROR google US D077: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:29,239 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:29,239 ERROR gemini US D077: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:29,841 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:29,841 ERROR google US D081: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:30,385 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:30,385 ERROR gemini US D081: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:30,992 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:30,993 ERROR google US D085: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:31,538 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:31,539 ERROR gemini US D085: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:32,138 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:32,138 ERROR google US D089: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:32,683 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:32,684 ERROR gemini US D089: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:33,279 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:33,279 ERROR google US D093: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:33,826 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:33,827 ERROR gemini US D093: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:34,413 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:34,414 ERROR google GB D097: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:34,959 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:34,960 ERROR gemini GB D097: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:35,561 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:35,562 ERROR google GB D101: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:36,108 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:36,109 ERROR gemini GB D101: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:36,707 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:36,708 ERROR google SG D105: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:37,252 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:37,253 ERROR gemini SG D105: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:37,849 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:37,849 ERROR google SG D109: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:38,402 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:38,402 ERROR gemini SG D109: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:39,003 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:39,004 ERROR google US D112: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:39,547 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:39,548 ERROR gemini US D112: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:40,164 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:40,164 ERROR google US D116: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:40,710 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:40,710 ERROR gemini US D116: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:41,297 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:41,297 ERROR google US D120: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:41,844 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:41,844 ERROR gemini US D120: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:42,459 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:42,460 ERROR google US D123: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:43,003 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:43,004 ERROR gemini US D123: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:43,599 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:43,600 ERROR google US D126: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:44,143 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:44,143 ERROR gemini US D126: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:44,734 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:44,735 ERROR google US D130: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:45,277 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:45,277 ERROR gemini US D130: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:45,875 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:45,875 ERROR google GB D134: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:46,420 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:46,421 ERROR gemini GB D134: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:47,018 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:47,018 ERROR google GB D140: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:47,564 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:47,564 ERROR gemini GB D140: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:48,158 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:48,159 ERROR google SG D147: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:48,703 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:48,703 ERROR gemini SG D147: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:49,294 INFO HTTP Request: POST https://google.serper.dev/search "HTTP/1.1 403 Forbidden"
+2026-11-30 12:41:49,295 ERROR google SG D151: Client error '403 Forbidden' for url 'https://google.serper.dev/search'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-11-30 12:41:49,843 INFO HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 400 Bad Request"
+2026-11-30 12:41:49,844 ERROR gemini SG D151: Client error '400 Bad Request' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-11-30 12:41:50,344 INFO run finished {'done': 0, 'skipped_existing': 0, 'errors': 200}
+2026-11-30 12:41:50,541 INFO alerts: no significant visibility changes (threshold 5.0 pts)
